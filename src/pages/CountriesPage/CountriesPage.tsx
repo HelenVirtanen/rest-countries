@@ -7,13 +7,22 @@ import styles from "./CountriesPage.module.scss";
 export const CountriesPage = () => {
   const { data: countries, isLoading, error } = useGetAllCountriesQuery();
   const selectedRegion = useAppSelector((state) => state.regionFilter.region);
+  const populationOrder = useAppSelector((state) => state.populationSort.populationOrder);
 
   if (isLoading) return <p>Loading...</p>;
   if (error) return <p>Error loading</p>;
 
-  const filteredCountries = selectedRegion
+  let filteredCountries = selectedRegion
     ? countries?.filter(country => country.region === selectedRegion)
     : countries;
+
+  if (filteredCountries && populationOrder) {
+    filteredCountries = [...filteredCountries].sort((a, b) => {
+      if (populationOrder === 'asc') return a.population - b.population;
+      if (populationOrder === 'desc') return b.population - a.population;
+      return 0;
+    });
+  }
 
   return (
     <div className={styles.countriesCatalog}>
@@ -25,6 +34,7 @@ export const CountriesPage = () => {
             alt={`Флаг ${country.name.common}`}
           />
           <h2 className={styles.countryName}>{country.name.common}</h2>
+          <p>{country.population}</p>
         </div>
       ))}
     </div>
