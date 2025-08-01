@@ -3,6 +3,7 @@
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 16px;
   padding: 20px;
+  background-color: rgb(224, 244, 255);
 }
 
 .countryCard {
@@ -13,7 +14,7 @@
   padding: 12px;
   border-radius: 8px;
   text-align: center;
-  background: transparent;
+  background: white;
   box-shadow: inset 3px 3px 8px rgb(147 194 216),
     inset -3px -3px 8px rgb(147 194 216), 1px 1px 1px rgba(147, 156, 227, 0.65);
   transition: transform 0.2s linear, box-shadow 0.2s linear;
@@ -23,15 +24,16 @@
     box-shadow: inset 2px 2px 8px rgba(31, 122, 182, 0.6),
       inset -2px -2px 8px rgba(31, 122, 182, 0.6);
   }
+}
 
-  .countryFlag {
-    max-width: 100%;
-    height: auto;
-  }
+.countryFlag {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
 
-  .countryName {
-    margin: 20px auto 10px;
-    color: rgb(23, 103, 160);
-    font-size: 24px;
-  }
+.countryName {
+  margin: 20px auto 10px;
+  color: rgb(23, 103, 160);
+  font-size: 24px;
 }
