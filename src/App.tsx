@@ -1,9 +1,8 @@
-function App() {
+import { CountriesPage } from "./pages/CountriesPage/CountriesPage"
 
-  return (
-    <>
-    </>
-  )
+
+function App() {
+  return <CountriesPage />
 }
 
 export default App
