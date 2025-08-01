@@ -11,8 +11,8 @@ export const restCountriesApi = createApi({
     }),
     getCountryByCode: builder.query<Country, string>({
       query: (code) => `alpha/${code}`,
-    }),
+    })
   }),
 })
 
-export const { useGetAllCountriesQuery, useGetCountryByCodeQuery } = restCountriesApi
+export const { useGetAllCountriesQuery, useGetCountryByCodeQuery} = restCountriesApi
