@@ -1,8 +1,11 @@
-import { CountriesPage } from "./pages/CountriesPage/CountriesPage"
-
+import { CountriesPage } from "./pages/CountriesPage/CountriesPage";
+import { Header } from "./widgets/Header/ui/Header";
 
 function App() {
-  return <CountriesPage />
+  return <>
+    <Header />
+    <CountriesPage />
+  </>;
 }
 
-export default App
+export default App;
