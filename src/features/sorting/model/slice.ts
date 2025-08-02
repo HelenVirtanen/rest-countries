@@ -5,7 +5,10 @@ interface SortState {
   populationOrder: 'asc' | 'desc' | '';
 }
 
-const savedSortOrder = localStorage.getItem('sort') || '';
+const storedValue = localStorage.getItem('sort');
+const validSortValues = ['asc', 'desc', ''] as const;
+const isValid = validSortValues.includes(storedValue as any);
+const savedSortOrder: 'asc' | 'desc' | '' = isValid ? storedValue as 'asc' | 'desc' | '' : '';
 
 const initialState: SortState = {
   populationOrder: savedSortOrder,

@@ -1,6 +1,8 @@
 .header {
   display: flex;
+  flex-wrap: wrap; 
   justify-content: flex-end;
+  align-items: center;
   background-color: #1f7ab6;
   padding: 30px;
   color: white;
@@ -9,19 +11,14 @@
   font-weight: bold;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   margin-block-end: 20px;
-  position: relative;
 
-  @media (max-width: 480px) {
-    position: static;
+  @media (max-width: 768px) {
     justify-content: center;
     flex-direction: column;
   }
 }
 
 .headerHeading {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
   margin: 0 auto;
   line-height: 1.2;
 
@@ -36,9 +33,7 @@
       color: #ecbf1f;
   }
 
-  @media (max-width: 480px) {
-    position: static;
-    transform: translateX(0);
+  @media (max-width: 768px) {
     margin-block-end: 20px;
   }
 }
@@ -65,4 +60,8 @@
   &:hover {
     background-color: #e0b20e;
   }
+}
+
+.activeSwitchButton {
+  background-color: #e0b20e;
 }
