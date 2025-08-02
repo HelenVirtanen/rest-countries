@@ -58,7 +58,7 @@ export const CountryDetails = () => {
       </div>
 
       {country.borders && country.borders.length > 0 && (
-        <div>
+        <article className={styles.borderCountries}>
           <h3>Border countries:</h3>
           <ul className={styles.bordersList}>
             {country.borders.map((borderCode: string) => (
@@ -69,8 +69,9 @@ export const CountryDetails = () => {
               </li>
             ))}
           </ul>
-        </div>
+        </article>
       )}
+      <button onClick={() => navigate(-1)} className={styles.backButton}>← Go back</button>
     </div>
   );
 };
