@@ -1,5 +1,6 @@
 import { useAppDispatch, useAppSelector } from "../../../shared/lib/hooks";
 import { setRegion } from "../model/slice";
+import styles from "./ReagionFilter.module.scss"
 
 export const RegionFilter = () => {
   const REGIONS = [
@@ -21,7 +22,7 @@ export const RegionFilter = () => {
   return (
     <div>
       <label htmlFor="region-select">Filter by region: </label>
-      <select id="region-select" value={selectedRegion} onChange={handleChange}>
+      <select id="region-select" value={selectedRegion} onChange={handleChange} className={styles.regionSelect}>
         <option value="">All regions</option>
         {REGIONS.map((region) => (
           <option key={region} value={region}>

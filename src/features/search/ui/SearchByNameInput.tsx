@@ -1,5 +1,6 @@
 import { useAppDispatch, useAppSelector } from "../../../shared/lib/hooks";
 import { setSearch } from "../model/slice";
+import styles from "../ui/SearchByNameInoyt.module.scss"
 
 export const SearchByNameInput = () => {
   const dispatch = useAppDispatch();
@@ -18,6 +19,7 @@ export const SearchByNameInput = () => {
         value={query}
         onChange={handleChange}
         placeholder="Enter country name"
+        className={styles.searchInput}
       />
     </div>
   );
