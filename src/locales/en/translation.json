@@ -17,5 +17,7 @@
   "ascending": "Ascending",
   "descending": "Descending",
   "searchByName": "Search by name",
-  "enterCountryName": "Enter country name"
+  "enterCountryName": "Enter country name",
+  "allRegions": "All regions",
+  "filterByRegion": "Filter by region"
 }

@@ -17,5 +17,7 @@
   "ascending": "По возрастанию",
   "descending": "По убыванию",
   "searchByName": "Поиск по названию",
-  "enterCountryName": "Введите название страны"
+  "enterCountryName": "Введите название страны",
+  "allRegions": "Все регионы",
+  "filterByRegion": "Фильтр по региону"
 }
