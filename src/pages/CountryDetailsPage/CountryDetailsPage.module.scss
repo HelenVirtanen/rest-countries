@@ -1,0 +1,87 @@
+.details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 700px;
+  margin: 0 auto 20px;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: inset 3px 3px 8px rgb(147 194 216),
+    inset -3px -3px 8px rgb(147 194 216), 1px 1px 1px rgba(147, 156, 227, 0.65);
+  text-align: center;
+  background-color: #f9f9f9;
+  transition: transform 0.2s linear, box-shadow 0.2s linear;
+}
+
+.detailsTitle {
+  margin-bottom: 1rem;
+  color: #333;
+  font-size: 2rem;
+}
+
+.detailsFlag {
+  width: 200px;
+  height: auto;
+  margin-bottom: 1.5rem;
+  border-radius: 0.5rem;
+}
+
+.detailsContent {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 0;
+  padding: 20px;
+  color: #555;
+  font-size: 1rem;
+  text-align: left;
+  list-style: none;
+
+  @media (max-width: 480px) {
+    flex-wrap: wrap;
+    gap: 0;
+    justify-content: flex-start;
+  }
+}
+
+.detailsColumn {
+  display: flex;
+  flex-direction: column;
+  max-width: calc(100% / 3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @media (max-width: 480px) {
+    max-width: 100%;
+  }
+}
+
+.detailsColumn li {
+  margin-block-end: 10px;
+}
+
+.bordersList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.bordersList li button {
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  color: white;
+  font-size: 0.9rem;
+  background-color: #0077cc;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.bordersList li button:hover {
+  background-color: #005fa3;
+}
