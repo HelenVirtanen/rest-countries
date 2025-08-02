@@ -5,8 +5,10 @@ interface SearchState {
   search: string
 }
 
+const savedName = localStorage.getItem('name') || '';
+
 const initialState: SearchState = {
-  search: ''
+  search: savedName,
 }
 
 export const searchByNameSlice = createSlice({
@@ -14,7 +16,8 @@ export const searchByNameSlice = createSlice({
   initialState,
   reducers: {
     setSearch(state, action: PayloadAction<string>) {
-      state.search = action.payload
+      state.search = action.payload;
+      localStorage.setItem('name', action.payload);
     },
   },
 })

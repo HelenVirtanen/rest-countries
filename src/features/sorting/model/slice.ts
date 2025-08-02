@@ -5,8 +5,10 @@ interface SortState {
   populationOrder: 'asc' | 'desc' | '';
 }
 
+const savedSortOrder = localStorage.getItem('sort') || '';
+
 const initialState: SortState = {
-  populationOrder: '',
+  populationOrder: savedSortOrder,
 };
 
 export const sortSlice = createSlice({
@@ -15,6 +17,7 @@ export const sortSlice = createSlice({
   reducers: {
     setPopulationOrder: (state, action: PayloadAction<'asc' | 'desc' | ''>) => {
       state.populationOrder = action.payload;
+      localStorage.setItem('sort', action.payload);
     },
   },
 });

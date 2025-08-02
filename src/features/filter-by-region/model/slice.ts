@@ -5,8 +5,10 @@ interface FilterState {
   region: string
 }
 
+const savedRegion = localStorage.getItem('region') || '';
+
 const initialState: FilterState = {
-  region: ''
+  region: savedRegion,
 }
 
 export const regionFilterSlice = createSlice({
@@ -14,7 +16,8 @@ export const regionFilterSlice = createSlice({
   initialState,
   reducers: {
     setRegion(state, action: PayloadAction<string>) {
-      state.region = action.payload
+      state.region = action.payload;
+      localStorage.setItem('region', action.payload);
     },
   },
 })
