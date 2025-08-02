@@ -11,5 +11,9 @@
   "languages": "Языки",
   "flag": "Флаг",
   "borderCountries": "Граничащие страны",
-  "noData": "Нет данных"
+  "noData": "Нет данных",
+  "sortByPopulation": "Сортировка по населению",
+  "noSorting": "Без сортировки",
+  "ascending": "По возрастанию",
+  "descending": "По убыванию"
 }

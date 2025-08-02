@@ -11,5 +11,9 @@
   "languages": "Languages",
   "flag": "Flag",
   "borderCountries": "Border countries",
-  "noData": "No data"
+  "noData": "No data",
+  "sortByPopulation": "Sort by population",
+  "noSorting": "No sorting",
+  "ascending": "Ascending",
+  "descending": "Descending"
 }
