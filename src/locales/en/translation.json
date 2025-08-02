@@ -1,0 +1,15 @@
+{
+  "title": "Countries of the World",
+  "back": "Back",
+  "region": "Region",
+  "subregion": "Subregion",
+  "area": "Area",
+  "capital": "Capital",
+  "currency": "Currency",
+  "population": "Population",
+  "timezones": "Timezones",
+  "languages": "Languages",
+  "flag": "Flag",
+  "borderCountries": "Border countries",
+  "noData": "No data"
+}

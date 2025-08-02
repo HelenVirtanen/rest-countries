@@ -2,6 +2,8 @@ import {
   useGetAllCountriesQuery
 } from "../../shared/api/countries";
 import { useAppSelector } from "../../shared/lib/hooks";
+import { useTranslation } from "react-i18next";
+import { getCountryName } from "../../shared/lib/getCountryName";
 import styles from "./CountriesPage.module.scss";
 import { useNavigate } from 'react-router-dom';
 
@@ -11,6 +13,7 @@ export const CountriesPage = () => {
   const searchCountryByName = useAppSelector(state => state.searchByName.search.toLowerCase());
   const populationOrder = useAppSelector((state) => state.populationSort.populationOrder);
   const navigate = useNavigate();
+  const { t, i18n } = useTranslation();
 
   if (isLoading) return <p>Loading...</p>;
   if (error) return <p>Error loading</p>;
@@ -40,9 +43,9 @@ export const CountriesPage = () => {
           <img
             className={styles.countryFlag}
             src={country.flags.svg}
-            alt={`Флаг ${country.name.common}`}
+            alt={`${t("flag")} ${getCountryName(country, i18n.language)}`}
           />
-          <h2 className={styles.countryName}>{country.name.common}</h2>
+          <h2 className={styles.countryName}>{getCountryName(country, i18n.language)}</h2>
         </div>
       ))}
     </div>

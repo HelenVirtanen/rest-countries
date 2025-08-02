@@ -1,4 +1,5 @@
 .header {
+  display: flex;
   background-color: #1f7ab6;
   padding: 30px;
   color: white;
@@ -18,5 +19,29 @@
     margin: 0;
     text-decoration: none;
     color: white;
+  }
+
+  &:hover a{
+      color: #ecbf1f;
+  }
+}
+
+.languageSwitchButtons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.languageSwitchButton {
+  padding: 15px;
+  margin: 0;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: 700;
+
+  &:active,
+  &:hover {
+    background-color: #e0b20e;
   }
 }

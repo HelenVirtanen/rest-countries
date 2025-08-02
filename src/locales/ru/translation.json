@@ -1,0 +1,15 @@
+{
+  "title": "Страны мира",
+  "back": "Назад",
+  "region": "Регион",
+  "subregion": "Субрегион",
+  "area": "Площадь",
+  "capital": "Столица",
+  "currency": "Валюта",
+  "population": "Население",
+  "timezones": "Часовые пояса",
+  "languages": "Языки",
+  "flag": "Флаг",
+  "borderCountries": "Граничащие страны",
+  "noData": "Нет данных"
+}
