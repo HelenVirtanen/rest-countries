@@ -15,5 +15,7 @@
   "sortByPopulation": "Sort by population",
   "noSorting": "No sorting",
   "ascending": "Ascending",
-  "descending": "Descending"
+  "descending": "Descending",
+  "searchByName": "Search by name",
+  "enterCountryName": "Enter country name"
 }

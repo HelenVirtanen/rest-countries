@@ -15,5 +15,7 @@
   "sortByPopulation": "Сортировка по населению",
   "noSorting": "Без сортировки",
   "ascending": "По возрастанию",
-  "descending": "По убыванию"
+  "descending": "По убыванию",
+  "searchByName": "Поиск по названию",
+  "enterCountryName": "Введите название страны"
 }
