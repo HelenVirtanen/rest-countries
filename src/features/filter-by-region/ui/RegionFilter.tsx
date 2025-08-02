@@ -19,7 +19,7 @@ export const RegionFilter = () => {
   };
 
   return (
-    <div style={{ margin: "20px" }}>
+    <div>
       <label htmlFor="region-select">Filter by region: </label>
       <select id="region-select" value={selectedRegion} onChange={handleChange}>
         <option value="">All regions</option>

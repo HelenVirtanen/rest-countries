@@ -34,7 +34,6 @@ export const CountriesPage = () => {
             alt={`Флаг ${country.name.common}`}
           />
           <h2 className={styles.countryName}>{country.name.common}</h2>
-          <p>{country.population}</p>
         </div>
       ))}
     </div>

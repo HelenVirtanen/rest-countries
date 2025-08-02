@@ -10,7 +10,7 @@ export const PopulationSort = () => {
   };
 
   return (
-    <div style={{ margin: "20px" }}>
+    <div>
       <label htmlFor="population-sort">Sort by population: </label>
       <select id="population-sort" value={populationOrder} onChange={handleChange}>
         <option value="">No sorting</option>
