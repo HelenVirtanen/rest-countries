@@ -7,6 +7,7 @@ import styles from "./CountriesPage.module.scss";
 export const CountriesPage = () => {
   const { data: countries, isLoading, error } = useGetAllCountriesQuery();
   const selectedRegion = useAppSelector((state) => state.regionFilter.region);
+  const searchCountryByName = useAppSelector(state => state.searchByName.search.toLowerCase());
   const populationOrder = useAppSelector((state) => state.populationSort.populationOrder);
 
   if (isLoading) return <p>Loading...</p>;
@@ -15,6 +16,12 @@ export const CountriesPage = () => {
   let filteredCountries = selectedRegion
     ? countries?.filter(country => country.region === selectedRegion)
     : countries;
+
+    if (filteredCountries && searchCountryByName) {
+    filteredCountries = filteredCountries.filter((country) =>
+      country.name.common.toLowerCase().includes(searchCountryByName)
+    );
+  }
 
   if (filteredCountries && populationOrder) {
     filteredCountries = [...filteredCountries].sort((a, b) => {
