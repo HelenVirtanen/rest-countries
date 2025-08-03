@@ -1,4 +1,14 @@
-# React + TypeScript + Vite
+# Countries of the World 🌍 React + TypeScript + Vite
+
+## 🖼️ Screenshots
+### Main page with countries
+![Main page](./src/screenshots/main-page.PNG)
+
+### Search, filter and sorting applied
+![Filter](./src/screenshots/filter.PNG)
+
+### Detailed information about country
+![Details](./src/screenshots/details.PNG)
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
